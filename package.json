@@ -4,7 +4,7 @@
   "description": "A simple jQuery plugin that transforms a set of Bootstrap tabs into a Bootstrap accordion.",
   "main": "tabcordion.js",
   "scripts": {
-    "build": "coffee -o . src/",
+    "build": "node init && coffee -o . src/",
     "watch": "coffee -w -o . src/"
   },
   "devDependencies": {
